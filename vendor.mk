@@ -7,7 +7,6 @@ ifeq ($(TARGET_USE_PREBUILT_MESA), true)
 PRODUCT_SOONG_NAMESPACES += vendor/open-rk3588/prebuilts/mesa
 
 PRODUCT_PACKAGES += \
-	libglapi \
 	libgbm_mesa \
         libGLESv1_CM_mesa \
         libGLESv2_mesa \
